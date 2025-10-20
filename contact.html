@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Contacts - DreamNest</title>
+</head>
+<body>
+      <header class="site-header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <div class="container navbar-container">
+        <a href="index.html" class="logo" aria-label="DreamNest Home">DreamNest</a>
+        
+        <ul class="nav-links" role="list">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="blog.html">Blog</a></li>          
+          <li class="auth"><a href="login.html">Log In</a></li>
+          <li class="auth"><a href="signup.html">Sign Up</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <h1>Contact us</h1>
+  <div class="container">
+  <form>
+    <label for="fname">First Name</label>
+    <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+    <label for="lname">Last Name</label>
+    <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+    <label for="lnumber">Phone Number</label>
+    <input type="number" id="lnumber" name="phonenumber" placeholder="Your phone number..">
+
+    <label for="lemail">Email</label>
+    <input type="email" id="lemail" name="email" placeholder="Your email..">
+    <!-- <label for="country">Country</label>
+    <select id="country" name="country">
+      <option value="australia">Australia</option>
+      <option value="canada">Canada</option>
+      <option value="usa">USA</option>
+    </select> -->
+
+    <label for="subject">Feedback</label>
+    <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+
+    <input type="submit" value="Submit">
+  </form>
+</div>
+
+</body>
+</html>
